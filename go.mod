@@ -2,7 +2,7 @@ module compaction-mcp
 
 go 1.26.1
 
-require github.com/mark3labs/mcp-go v1.7.0
+require github.com/mark3labs/mcp-go v1.8.0
 
 require (
 	github.com/google/jsonschema-go v0.4.3 // indirect
