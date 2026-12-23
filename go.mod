@@ -2,7 +2,10 @@ module compaction-mcp
 
 go 1.26.1
 
-require github.com/mark3labs/mcp-go v1.10.0
+require (
+	github.com/lukaszraczylo/oss-telemetry v0.2.5
+	github.com/mark3labs/mcp-go v1.10.0
+)
 
 require (
 	github.com/google/jsonschema-go v0.4.4 // indirect

@@ -193,6 +193,12 @@ persist.go    - Atomic JSON persistence with background save
 tokens.go     - Token count estimation (~4 chars/token)
 ```
 
+## Telemetry
+
+On startup compaction-mcp sends one anonymous adoption ping: project name, version and timestamp. It runs in the background with a 2-second timeout and cannot block startup. It never writes to stdout, so the MCP protocol channel stays clean.
+
+To opt out, set `DO_NOT_TRACK=1`, `OSS_TELEMETRY_DISABLED=1` or `COMPACTION_MCP_DISABLE_TELEMETRY=1`. See [oss-telemetry](https://github.com/lukaszraczylo/oss-telemetry#disabling-telemetry) for the wire format and source.
+
 ## License
 
 Private.
