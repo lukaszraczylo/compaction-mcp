@@ -3,7 +3,7 @@ module compaction-mcp
 go 1.26.1
 
 require (
-	github.com/lukaszraczylo/oss-telemetry v0.2.5
+	github.com/lukaszraczylo/oss-telemetry v0.2.9
 	github.com/mark3labs/mcp-go v1.10.0
 )
 
